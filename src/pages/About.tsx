@@ -116,8 +116,8 @@ const About = () => {
               <CardContent>
                 <div className="mb-4 p-4 rounded-lg bg-gold/10 border border-gold/20 inline-block">
                   <p className="text-sm font-semibold text-gold-dark mb-1">This Year's Theme</p>
-                  <p className="text-2xl font-bold text-foreground">DECODE</p>
-                  <p className="text-xs text-muted-foreground mt-1">Archeology-based field exploration</p>
+                  <p className="text-2xl font-bold text-foreground">BIOBUZZ</p>
+                  <p className="text-xs text-muted-foreground mt-1">Garden themed pollination</p>
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
                   The theme of this year's competition is <strong className="text-gold-dark font-semibold">BIOBUZZ</strong>, in which teams explore a garden-based field. Our team is dedicated to <strong className="text-gold-dark">exploring the past and changing the future</strong> through innovation and technology. Through our program, we hope we will give all of our members the skills they need to <strong className="text-gold-dark">open new paths to the future</strong>. Students learn to take the lead on individually initiated projects and work with fellow students–this balance is designed to allow students to develop both <strong className="text-primary">independence and teamwork skills</strong>.
@@ -151,7 +151,7 @@ const About = () => {
                       <span className="h-2 w-2 rounded-full bg-gold mt-2 flex-shrink-0"></span>
                       <div>
                         <strong className="text-gold-dark block mb-1">Learn and Apply Computer-Aided Design (CAD) Skills</strong>
-                        <span className="text-sm text-muted-foreground">CAD is integral to harnessing the power of <strong className="text-gold-dark">3-D printers</strong>, and allows custom parts for <strong className="text-gold-dark">maximum efficiency and minimum environmental impact</strong>.</span>
+                        <span className="text-sm text-muted-foreground">CAD is integral to harnessing the power of <strong className="text-gold-dark">3-D printers, CNC machines, and Lazer Cutters</strong>, and allows custom parts for <strong className="text-gold-dark">maximum efficiency and minimum environmental impact</strong>.</span>
                       </div>
                     </div>
                   </div>
