@@ -67,7 +67,7 @@ const Footer = () => {
             © {new Date().getFullYear()} FTC Rohawklings. All rights reserved.
           </p>
           <p className="text-sm text-primary-foreground/60">
-            Made by Ronav Shah
+            Made by Ronav Shah and Andy Zhang
           </p>
         </div>
       </div>
