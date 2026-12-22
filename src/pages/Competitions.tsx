@@ -13,10 +13,18 @@ const Competitions = () => {
 
   const pastAchievements = [
     {
+      title: "NYC Qualifier 5",
+      award: "24661 Advanced to Super Qualifiers, Control Award",
+      year: "2026 - Dec 19",
+      team: "24661",
+      description: "At NYC Qualifier 5, Team 24661 qualified to NYC's Super Qualifiers, winning the Control award for our autonomous performance."
+    },
+    {
       title: "NYC Superqualifier 1",
       award: "24661 qualified to NYC Champs; 32863 – 2nd Place Connect Award",
       year: "2026 - Feb 28",
-      description: "At NYC Superqualifier 1, Team 24661 qualified to the NYC Championship and Team 32863 earned the 2nd Place Connect Award.",
+      team: "24661"
+      description: "At NYC Superqualifier 1, Team 24661 qualified to the NYC Championship.",
     },
     {
       title: "NYC Qualifier 8",
@@ -24,13 +32,6 @@ const Competitions = () => {
       year: "2026 - Jan 17",
       team: "24661",
       description: "Won 1st Place Ranking, Sustain Award #2, and Alliance 1 Captain at NYC Qualifier 8 on January 17, 2026.",
-    },
-    {
-      title: "NYC Qualifier 6",
-      award: "Think Award",
-      year: "2026 - Jan 3",
-      team: "32863",
-      description: "Won the Think Award at NYC Qualifier 6 on January 3, 2026.",
     },
     {
       title: "NYC Qualifier 8",
@@ -158,7 +159,7 @@ const Competitions = () => {
               </CardHeader>
               <CardContent className="space-y-4 pt-6">
                 <p className="text-muted-foreground leading-relaxed">
-                  Founded in <strong className="text-primary">1989 by inventor Dean Kamen</strong>, <strong className="text-primary">FIRST (For Inspiration and Recognition of Science and Technology)</strong> is a global nonprofit organization that prepares young people for the future through a suite of welcoming, team-based robotics programs. The theme of this year's competition is <strong className="text-gold-dark font-semibold">DECODE</strong>, in which teams explore an archeology-based field. Our team is dedicated to <strong className="text-primary">exploring the past and changing the future</strong> through innovation and technology.
+                  Founded in <strong className="text-primary">1989 by inventor Dean Kamen</strong>, <strong className="text-primary">FIRST (For Inspiration and Recognition of Science and Technology)</strong> is a global nonprofit organization that prepares young people for the future through a suite of welcoming, team-based robotics programs. The theme of this year's competition is <strong className="text-gold-dark font-semibold">BIOBUZZ</strong>, in which teams explore an archeology-based field. Our team is dedicated to <strong className="text-primary">exploring the past and changing the future</strong> through innovation and technology.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
                   Established in <strong className="text-primary">2023</strong>, we've achieved remarkable success: winning the <strong className="text-gold-dark">Think Award at NYC Qualifier 6</strong>, achieving <strong className="text-gold-dark">1st Place Ranking at NYC Qualifier 8</strong>, and finishing <strong className="text-primary">Rank 3 out of 21 Teams in NYC Qualifier 8</strong>. We've also participated in <strong className="text-gold-dark">MakerFaire Coney Island</strong>, displaying our 2024 Centerstage season robot.
