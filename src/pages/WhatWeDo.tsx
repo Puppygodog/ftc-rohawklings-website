@@ -7,43 +7,43 @@ const WhatWeDo = () => {
     {
       icon: Wrench,
       title: "Mechanical and Electrical",
-      lead: "Co-captains",
+      lead: "Dylan Liao",
       description: "Design and build the physical components of our robots, including <strong class='text-primary'>mechanical systems, electrical wiring</strong>, and <strong class='text-primary'>integration of sensors and motors</strong>.",
       color: "primary",
     },
     {
       icon: Code,
       title: "Programming",
-      lead: "Co-captains",
+      lead: "Aliou Bah",
       description: "Learn and apply <strong class='text-gold-dark'>Java coding skills</strong> to program robot behaviors, <strong class='text-gold-dark'>autonomous routines</strong>, and <strong class='text-gold-dark'>teleoperated controls</strong>. Programming is crucial for building the fundamentals necessary for advanced robotics.",
       color: "gold",
     },
     {
       icon: Cog,
       title: "Computer Aided Design",
-      lead: "Co-captains",
-      description: "Create custom parts using <strong class='text-primary'>Computer-Aided Design software</strong>. CAD is integral to harnessing the power of <strong class='text-primary'>3-D printers</strong>, allowing custom parts for <strong class='text-primary'>maximum efficiency and minimum environmental impact</strong>.",
+      lead: "Katherine Wu",
+      description: "Create custom parts using <strong class='text-primary'>Computer-Aided Design software</strong>. CAD is integral to harnessing the power of <strong class='text-primary'>3-D printers, CNC machines, and lazer cutters,</strong>, allowing custom parts for <strong class='text-primary'>maximum efficiency and minimum environmental impact</strong>.",
       color: "primary",
     },
     {
       icon: Award,
-      title: "Sponsorship and Fundraising",
-      lead: "Dean Chokshi",
-      description: "Build <strong class='text-gold-dark'>financial and outreach skills</strong> to secure funding for the team. This includes <strong class='text-gold-dark'>managing sponsorship relationships</strong>, organizing fundraising events, and maintaining donor communications.",
+      title: "Awards",
+      lead: "Yu Chun Woo",
+      description: "Write a <strong class='text-gold-dark'>15 page portfolio</strong> summarizing the processes and accomplishments of our team, and a speech detailing a more consise version of the portfolio. Both are vital to earning awards, which can give us large amounts of ranking points.",
       color: "gold",
     },
     {
       icon: Users2,
       title: "Media",
-      lead: "Dylan Liao",
-      description: "Manage team <strong class='text-primary'>social media presence</strong>, create content for competitions and events, document team activities, and maintain our online presence. Our Instagram account has <strong class='text-primary'>over 190 followers</strong> and is continually expanding.",
+      lead: "Hannah Shi",
+      description: "Manage team <strong class='text-primary'>social media presence</strong>, create content for competitions and events, document team activities, and maintain our online presence. Our Instagram account has <strong class='text-primary'>over 350 followers</strong> and is continually expanding.",
       color: "primary",
     },
     {
       icon: Calendar,
       title: "Outreach",
-      lead: "Dylan Liao",
-      description: "Organize <strong class='text-gold-dark'>community events</strong>, participate in outreach programs like <strong class='text-gold-dark'>MakerFaire</strong>, help other schools start their own FTC teams, and make <strong class='text-gold-dark'>robotics education accessible to everyone</strong>. We've aided the <strong class='text-gold-dark'>Marymount School in starting their own FTC team</strong>.",
+      lead: "Dean Choski",
+      description: "Organize <strong class='text-gold-dark'>community events</strong>, participate in outreach programs like <strong class='text-gold-dark'>MakerFaire</strong>, help other schools start their own FTC teams, and make <strong class='text-gold-dark'>robotics education accessible to everyone</strong>. We've aided the <strong class='text-gold-dark'>Anderson Elementary School in starting their own FTC team</strong>.",
       color: "gold",
     },
   ];
@@ -150,7 +150,7 @@ const WhatWeDo = () => {
               </CardHeader>
               <CardContent className="space-y-4 pt-6 pl-8">
                 <p className="text-muted-foreground leading-relaxed">
-                  Our team meets every <strong className="text-primary">Wednesday at Hunter College High School from 11:00-11:54</strong>, with additional build sessions <strong className="text-gold-dark">multiple times a week at Cornell Tech's STEM Center on Roosevelt Island</strong>. The structure of our STEM center meets is designed to build skills for our students to attend <strong className="text-primary">FRC, the high school division</strong>, as well as to apply these skills to future workplace and learning settings.
+                  Our team meets every <strong className="text-primary">Thursday at Hunter College High School from 11:00-11:54</strong>, with additional build sessions <strong className="text-gold-dark">multiple times a week at Cornell Tech's STEM Center on Roosevelt Island</strong>. The structure of our STEM center meets is designed to build skills for our students to attend <strong className="text-primary">FRC, the high school division</strong>, as well as to apply these skills to future workplace and learning settings.
                 </p>
                 <p className="text-muted-foreground leading-relaxed">
                   Students learn to take the lead on individually initiated projects and work with fellow students–this balance is designed to allow students to develop both <strong className="text-primary">independence and teamwork skills</strong>. Especially in a world rapidly being shaped by artificial intelligence, <strong className="text-primary font-semibold">soft skills are more important to develop than ever</strong>. Experiential learning often happens in the educational and workplace settings, and Rohawklings aims to train students to adapt to these structured environments while ensuring learning is done.
