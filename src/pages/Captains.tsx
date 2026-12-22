@@ -10,43 +10,55 @@ import kateImg from "@/assets/kate.png";
 const Captains = () => {
   const captains = [
     {
-      name: "Charlie Zhang",
+      name: "Manda He",
       role: "Co-Captain",
       image: charlieImg,
-      description: "Hello! My name is Charlie Zhang and I am one of the co-captains for the 2025 to 2026 FTC Season. I'm looking forward to spreading my love of STEM and teaching my teammates the fundamentals of robotics this year, and also expanding my own knowledge! Outside of robotics, I enjoy playing golf, tennis, badminton, and guitar! Looking forward to the season ahead!",
+      description: "[manda desc]",
     },
     {
-      name: "Catherine Du",
+      name: "Lily Lin",
       role: "Co-Captain",
       image: catherineImg,
-      description: "Hi! My name is Catherine Zhu and I am one of the co-captains for Rohawklings Gold. I help to guide the decision making process and serve as a part of the mentorship that keeps Rohawklings alive, promoting robotics education by supporting the programming-oriented side of 32863 in its rookie year. I love working with our dedicated team, including managing outreach and working closely with my fellow leads. Outside of robotics, I am obsessed with earth and environmental sciences and believe that a better world is fought for with unity and cohesion.",
-    },
-    {
-      name: "Zoe Yeh",
-      role: "Co-Captain",
-      image: zoeImg,
-      description: "Hi guys!! My name is Zoe Yeh and I'm one of the co-captains for 32863 Rohawklings Gold!!! I'm so excited to be captain this year and work with all of you for robotics! I come from some robotics background, with an interest in STEM since I was very young. Ever since I started coding with blocks on scratch and experimenting with high voltage, I've been attracted to robotics like a magnet! Last year, I helped lead and participate in an FLL team that placed 8th in the NYC Semifinals, and I also have been on FTC at Hunter since 7th grade. On the robotics team I hope to value creativity as well as feasibility, making sure all our ideas get heard and iterated so that we could implement them on the robot! I love trying new things and figuring out how to make it work, so I'm always ready for a challenge! I'll also be valuing good teamwork and gracious professionalism!",
-    },
-    {
-      name: "Zhiyan Huang",
-      role: "Co-Captain",
-      image: zhiyanImg,
-      description: "Hi! My name is Zhiyan Huang and I am one of the co-captains for 24661 Rohawklings Purple. I enjoy the process of problem-solving, making and refining things; I used to do a lot of origami and DIY. I played around with Scratch quite a bit, which helped me transition pretty smoothly to actual programming languages and competitive coding. I have been on FRC Rohawks since last year and learn a lot about the design process, from an abstract idea all the way to hardware and software, including trade-offs. We value efforts and enthusiasm over anything, so don't be afraid if you're new to this; everyone started by learning, and we'll be working together as a supportive team! I really look forward to an exciting season and wish everyone the best of luck!",
+      description: "[lily desc]",
     },
   ];
 
   const managers = [
     {
-      name: "Lily Wu",
-      role: "Treasurer",
-      image: lilyImg,
-      description: "My name is Liliana (Lily) Wu, and I'm the treasurer for the Rohawklings FTC teams! This means that I manage the Rohawklings finances under the supervision of our faculty advisor and school director. I'm so excited to be a part of this team, especially since my love for robotics only increases as I get older. I got into robotics in the 3rd grade, when I first realized the joy of making something with your hands and watching it run. I hope to help make this team as efficient as possible, while also making sure that everyone is included and has a fun experience!",
+      name: "Aliou Bah",
+      role: "Code Lead",
+      image: zoeImg,
+      description: "[aliou desc]",
     },
     {
-      name: "Kate Thuya",
-      role: "Outreach Manager",
-      image: kateImg,
-      description: "Hi, I'm Kate!! The Outreach Manager of Rohawklings! This year, I'm focused on creating as much impact on our community as possible, so I'm who you should reach out to if you ever want to collaborate. (Wink wink.) My first forays into robotics started in kindergarten, where I sobbed after being denied a place on the FLL team. Since then, I've been working in the sidelines to improve myself… haha… #graciousprofessionalism But besides that, I love physics, art, and engineering, and hope to express my love of the subjects through the beautiful intertwining of them in robotics! 🤫",
+      name: "name here",
+      role: "role here",
+      image: zhiyanImg,
+      description: "[desc here]",
+    },
+    {
+      name: "name here",
+      role: "role here",
+      image: zhiyanImg,
+      description: "[desc here]",
+    },
+    {
+      name: "name here",
+      role: "role here",
+      image: zhiyanImg,
+      description: "[desc here]",
+    },
+    {
+      name: "name here",
+      role: "role here",
+      image: zhiyanImg,
+      description: "[desc here]",
+    },
+    {
+      name: "name here",
+      role: "role here",
+      image: zhiyanImg,
+      description: "[desc here]",
     },
   ];
 
@@ -127,7 +139,7 @@ const Captains = () => {
         </div>
       </section>
 
-      {/* Managers Section */}
+      {/* Board Section */}
       <section className="py-16 bg-colorful-intense relative overflow-hidden">
         <DecorativeBlobs variant="gold" />
         <DecorativeRings />
@@ -140,7 +152,7 @@ const Captains = () => {
           <div className="max-w-6xl mx-auto">
             <div className="flex items-center gap-3 mb-10">
               <div className="h-1 w-16 bg-gold rounded-full"></div>
-              <h2 className="text-3xl font-bold text-foreground">Team Managers</h2>
+              <h2 className="text-3xl font-bold text-foreground">The Board</h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {managers.map((manager, index) => (
