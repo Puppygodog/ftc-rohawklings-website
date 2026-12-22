@@ -87,18 +87,18 @@ const About = () => {
                     <div className="text-sm text-muted-foreground">Established</div>
                   </div>
                   <div className="text-center p-4 rounded-lg bg-gold/10 border border-gold/20">
-                    <div className="text-xl font-bold text-gold-dark mb-1">1st Place</div>
-                    <div className="text-sm text-muted-foreground">NYC Qualifier 8</div>
+                    <div className="text-xl font-bold text-gold-dark mb-1">2nd Ranked Alliance</div>
+                    <div className="text-sm text-muted-foreground">NYC Qualifier 5</div>
                   </div>
                   <div className="text-center p-4 rounded-lg bg-primary/10 border border-primary/20">
-                    <div className="text-3xl font-bold text-primary mb-1">3rd Place</div>
-                    <div className="text-sm text-muted-foreground">NYC Qualifier 8</div>
+                    <div className="text-3xl font-bold text-primary mb-1">Undetermined</div>
+                    <div className="text-sm text-muted-foreground">NYC Super Qualifieres</div>
                   </div>
                 </div>
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground leading-relaxed mb-4">
-                  Established in <strong className="text-primary">2023</strong>, the Rohawklings have achieved remarkable success in a short time. Our top achievements include winning the <strong className="text-gold-dark">Think Award at NYC Qualifier 6</strong>, achieving <strong className="text-gold-dark">1st Place Ranking at NYC Qualifier 8</strong>, and finishing <strong className="text-primary">Rank 3 out of 21 Teams in NYC Qualifier 8</strong>. We've also <strong className="text-primary">aided the Marymount School in starting their own FTC team</strong> and participated in <strong className="text-gold-dark">MakerFaire Coney Island</strong>, displaying our 2024 Centerstage season robot. Our journey has been marked by continuous learning, growth, and achievement.
+                  Established in <strong className="text-primary">2023</strong>, the Rohawklings have achieved remarkable success in a short time. Our top achievements include winning the <strong className="text-gold-dark">Control Award at NYC Qualifier 5</strong>, achieving <strong className="text-gold-dark">2nd Ranked Alliance at NYC Qualifier 5</strong>, and qualifying to <strong className="text-primary">NYC Super Qualifiers</strong>. We've also <strong className="text-primary">aided the Anderson Elementary School in starting their own FTC team</strong> and participated in <strong className="text-gold-dark">MakerFaire Coney Island</strong>, displaying our 2025 DECODE season robot. Our journey has been marked by continuous learning, growth, and achievement.
                 </p>
               </CardContent>
             </Card>
@@ -120,7 +120,7 @@ const About = () => {
                   <p className="text-xs text-muted-foreground mt-1">Archeology-based field exploration</p>
                 </div>
                 <p className="text-muted-foreground leading-relaxed">
-                  The theme of this year's competition is <strong className="text-gold-dark font-semibold">DECODE</strong>, in which teams explore an archeology-based field. Our team is dedicated to <strong className="text-gold-dark">exploring the past and changing the future</strong> through innovation and technology. Through our program, we hope we will give all of our members the skills they need to <strong className="text-gold-dark">open new paths to the future</strong>. Students learn to take the lead on individually initiated projects and work with fellow students–this balance is designed to allow students to develop both <strong className="text-primary">independence and teamwork skills</strong>.
+                  The theme of this year's competition is <strong className="text-gold-dark font-semibold">BIOBUZZ</strong>, in which teams explore a garden-based field. Our team is dedicated to <strong className="text-gold-dark">exploring the past and changing the future</strong> through innovation and technology. Through our program, we hope we will give all of our members the skills they need to <strong className="text-gold-dark">open new paths to the future</strong>. Students learn to take the lead on individually initiated projects and work with fellow students–this balance is designed to allow students to develop both <strong className="text-primary">independence and teamwork skills</strong>.
                 </p>
               </CardContent>
             </Card>
