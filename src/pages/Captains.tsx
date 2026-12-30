@@ -1,7 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DecorativeBlobs, DecorativeRings, DecorativeCorners, DecorativeLines } from "@/components/DecorativeElements";
-import charlieImg from "@/assets/charlie.png";
-import catherineImg from "@/assets/catherine.png";
+import mandaImg from "@/assets/manda.jpeg";
+import aliouImg from "@/assets/Aliou.jpeg";
 import zoeImg from "@/assets/zoe.png";
 import zhiyanImg from "@/assets/zhiyan.png";
 import lilyImg from "@/assets/lily.png";
@@ -12,13 +12,13 @@ const Captains = () => {
     {
       name: "Manda He",
       role: "Co-Captain",
-      image: charlieImg,
-      description: "[manda desc]",
+      image: mandaImg,
+      description: "hi i love love love stem and robotics and engineering and spreading stem and education and being a gracious proffesional\u2122",
     },
     {
       name: "Lily Lin",
       role: "Co-Captain",
-      image: catherineImg,
+      image: zoeImg,
       description: "[lily desc]",
     },
   ];
@@ -27,38 +27,20 @@ const Captains = () => {
     {
       name: "Aliou Bah",
       role: "Code Lead",
-      image: zoeImg,
-      description: "[aliou desc]",
+      image: aliouImg,
+      description: "I like coding and java and i hate claude and chatgpt",
     },
     {
-      name: "name here",
-      role: "role here",
+      name: "Dylan Liao",
+      role: "Build Lead",
       image: zhiyanImg,
-      description: "[desc here]",
+      description: "I like robotics and stem and pokemon and chem [bars?]",
     },
     {
-      name: "name here",
-      role: "role here",
+      name: "Dean Choski",
+      role: "Outreach Lead",
       image: zhiyanImg,
-      description: "[desc here]",
-    },
-    {
-      name: "name here",
-      role: "role here",
-      image: zhiyanImg,
-      description: "[desc here]",
-    },
-    {
-      name: "name here",
-      role: "role here",
-      image: zhiyanImg,
-      description: "[desc here]",
-    },
-    {
-      name: "name here",
-      role: "role here",
-      image: zhiyanImg,
-      description: "[desc here]",
+      description: "Other than Robotics, I like to play Tennis, explore NYC, and do literally anything Pokemon related.",
     },
   ];
 
