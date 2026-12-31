@@ -1,7 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DecorativeBlobs, DecorativeRings, DecorativeCorners, DecorativeLines } from "@/components/DecorativeElements";
 import mandaImg from "@/assets/manda.jpeg";
-import aliouImg from "@/assets/Aliou.jpeg";
+import aliouImg from "@/assets/aliou.jpeg";
 import zoeImg from "@/assets/zoe.png";
 import zhiyanImg from "@/assets/zhiyan.png";
 import lilyImg from "@/assets/lily.png";
