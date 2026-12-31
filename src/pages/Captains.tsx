@@ -4,7 +4,7 @@ import mandaImg from "@/assets/manda.jpeg";
 import aliouImg from "@/assets/aliou.jpeg";
 import lilyImg from "@/assets/Lily.jpg";
 import zhiyanImg from "@/assets/zhiyan.png";
-import lilyImg from "@/assets/lily.png";
+import lily2Img from "@/assets/lily.png";
 import kateImg from "@/assets/kate.png";
 
 const Captains = () => {
