@@ -23,7 +23,7 @@ const Competitions = () => {
       title: "NYC Superqualifier 1",
       award: "24661 qualified to NYC Champs; 32863 – 2nd Place Connect Award",
       year: "2026 - Feb 28",
-      team: "24661"
+      team: "24661",
       description: "At NYC Superqualifier 1, Team 24661 qualified to the NYC Championship.",
     },
     {
