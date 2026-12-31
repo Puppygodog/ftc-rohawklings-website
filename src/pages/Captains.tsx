@@ -2,7 +2,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { DecorativeBlobs, DecorativeRings, DecorativeCorners, DecorativeLines } from "@/components/DecorativeElements";
 import mandaImg from "@/assets/manda.jpeg";
 import aliouImg from "@/assets/aliou.jpeg";
-import zoeImg from "@/assets/zoe.png";
+import lilyImg from "@/assets/Lily.jpg";
 import zhiyanImg from "@/assets/zhiyan.png";
 import lilyImg from "@/assets/lily.png";
 import kateImg from "@/assets/kate.png";
@@ -18,7 +18,7 @@ const Captains = () => {
     {
       name: "Lily Lin",
       role: "Co-Captain",
-      image: zoeImg,
+      image: lilyImg,
       description: "[lily desc]",
     },
   ];
